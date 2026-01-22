@@ -1,0 +1,2 @@
+/usr/bin/ar qc libqblock.a CMakeFiles/qblock_static.dir/src/bitq_index.cpp.o CMakeFiles/qblock_static.dir/src/csr_reader.cpp.o CMakeFiles/qblock_static.dir/src/index_analyzer.cpp.o CMakeFiles/qblock_static.dir/src/lut.cpp.o CMakeFiles/qblock_static.dir/src/quant_map.cpp.o CMakeFiles/qblock_static.dir/src/stop_timer_aggregator.cpp.o
+/usr/bin/ranlib libqblock.a

@@ -1,0 +1,9 @@
+/home/ubuntu/bitq-code/QBlock/build/CMakeFiles/qblock_static.dir
+/home/ubuntu/bitq-code/QBlock/build/CMakeFiles/qblock_shared.dir
+/home/ubuntu/bitq-code/QBlock/build/CMakeFiles/qblock.dir
+/home/ubuntu/bitq-code/QBlock/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/bitq-code/QBlock/build/CMakeFiles/rebuild_cache.dir
+/home/ubuntu/bitq-code/QBlock/build/CMakeFiles/list_install_components.dir
+/home/ubuntu/bitq-code/QBlock/build/CMakeFiles/install.dir
+/home/ubuntu/bitq-code/QBlock/build/CMakeFiles/install/local.dir
+/home/ubuntu/bitq-code/QBlock/build/CMakeFiles/install/strip.dir
